@@ -1,6 +1,6 @@
 # Permutation-Based Inference for Benford's Law under Skewed Generalized Error Distributions
 
-[![Cite (BibTeX)](https://img.shields.io/badge/Cite-BibTeX-blue)](https://github.com/mevalerio/Piscopo_et_al_2026_NPC_Benford/releases/latest/download/citation.bib) [![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs00362--026--01970--4-blue)](https://doi.org/10.1007/s00362-026-01970-4)
+[![Cite (BibTeX)](https://img.shields.io/badge/Cite-BibTeX-blue)](https://raw.githubusercontent.com/mevalerio/Piscopo_et_al_2026_NPC_Benford/main/citation.bib) [![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs00362--026--01970--4-blue)](https://doi.org/10.1007/s00362-026-01970-4)
 
 Code and simulation output to reproduce the results of:
 
@@ -134,7 +134,7 @@ replication of the same design, which agrees with the article up to Monte Carlo 
 
 ## How to cite
 
-Click the **Cite (BibTeX)** badge above to download [`citation.bib`](citation.bib), or copy the entry below:
+Click the **Cite (BibTeX)** badge above to open [`citation.bib`](citation.bib), or copy the entry below:
 
 ```bibtex
 @article{Piscopo2026Benford,
