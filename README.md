@@ -1,5 +1,7 @@
 # Permutation-Based Inference for Benford's Law under Skewed Generalized Error Distributions
 
+[![Cite (BibTeX)](https://img.shields.io/badge/Cite-BibTeX-blue)](https://github.com/mevalerio/Piscopo_et_al_2026_NPC_Benford/releases/latest/download/citation.bib) [![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs00362--026--01970--4-blue)](https://doi.org/10.1007/s00362-026-01970-4)
+
 Code and simulation output to reproduce the results of:
 
 > Piscopo G., Ficcadenti V., Giacalone M., Longobardi M. (2026). Permutation-Based Inference for
@@ -14,6 +16,7 @@ If you use this code or the simulation output, please cite the article (see [How
 |------|---------|
 | `benford_sged_unified.R` | Full Monte Carlo simulation: draws SGED samples, computes chi-square, MAD and the NPC global test, and writes the raw results, all tables and all heatmaps |
 | `regenerate_tables.R` | Rebuilds the tables from the archived raw results in a few minutes, without rerunning the simulation |
+| `citation.bib` | BibTeX entry for the article |
 | `check_replication.R` | Reruns five replications of one grid cell and checks them against the archive (a few minutes) |
 | `outputs/raw/sged_benford_unified.csv.xz` | Raw output of the simulation reported in the article: 400 grid cells × 1,000 replications = 400,000 rows, 44 columns |
 | `outputs/tables/`, `outputs/figures/` | Tables 2–10 and Figures 3–11 of the article, as produced by the code |
@@ -131,13 +134,16 @@ replication of the same design, which agrees with the article up to Monte Carlo 
 
 ## How to cite
 
+Click the **Cite (BibTeX)** badge above to download [`citation.bib`](citation.bib), or copy the entry below:
+
 ```bibtex
 @article{Piscopo2026Benford,
   author  = {Piscopo, Gianfranco and Ficcadenti, Valerio and Giacalone, Massimiliano and Longobardi, Maria},
   title   = {Permutation-Based Inference for {Benford's} Law under Skewed Generalized Error Distributions},
   journal = {Statistical Papers},
   year    = {2026},
-  doi     = {10.1007/s00362-026-01970-4}
+  doi     = {10.1007/s00362-026-01970-4},
+  url     = {https://doi.org/10.1007/s00362-026-01970-4}
 }
 ```
 
