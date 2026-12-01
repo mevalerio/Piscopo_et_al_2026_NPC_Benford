@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or the simulation output, please cite the article below."
+title: "Code for: Permutation-Based Inference for Benford's Law under Skewed Generalized Error Distributions"
+authors:
+  - family-names: Piscopo
+    given-names: Gianfranco
+  - family-names: Ficcadenti
+    given-names: Valerio
+    orcid: "https://orcid.org/0000-0001-8786-8213"
+  - family-names: Giacalone
+    given-names: Massimiliano
+  - family-names: Longobardi
+    given-names: Maria
+repository-code: "https://github.com/mevalerio/Piscopo_et_al_2026_NPC_Benford"
+preferred-citation:
+  type: article
+  title: "Permutation-Based Inference for Benford's Law under Skewed Generalized Error Distributions"
+  authors:
+    - family-names: Piscopo
+      given-names: Gianfranco
+    - family-names: Ficcadenti
+      given-names: Valerio
+      orcid: "https://orcid.org/0000-0001-8786-8213"
+    - family-names: Giacalone
+      given-names: Massimiliano
+    - family-names: Longobardi
+      given-names: Maria
+  journal: "Statistical Papers"
+  year: 2026
+  doi: "10.1007/s00362-026-01970-4"
